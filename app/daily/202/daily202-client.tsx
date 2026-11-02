@@ -105,7 +105,7 @@ const sections: LessonSection[] = [
     "paragraphs": [
       "Regla mental: antes de implementar una petición, entiende qué trabajo necesita completar la persona.",
       "Hoy aprendiste a reconstruir la necesidad detrás de una funcionalidad solicitada. La propuesta inicial sigue siendo una opción, pero ahora puedes contrastarla con el propósito y las condiciones de uso.",
-      "En el día 203, todavía planificado, utilizaremos esa necesidad para definir un caso de uso desde el objetivo del usuario."
+      "En el día 203 utilizamos esa necesidad para definir un caso de uso desde el objetivo del usuario."
     ]
   }
 ];

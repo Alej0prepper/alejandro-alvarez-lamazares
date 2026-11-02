@@ -59,6 +59,66 @@ async function getLessonTitlesByDay(): Promise<Map<number, string>> {
 
 const publishedLessons = [
   {
+    date: "2026-02-16",
+    title: "Leccion 5: Idempotencia",
+    href: "/daily/5",
+  },
+  {
+    date: "2026-02-16",
+    title: "Leccion 6: Orquestacion",
+    href: "/daily/6",
+  },
+  {
+    date: "2026-02-18",
+    title: "Leccion 7: Transacciones y Consistencia",
+    href: "/daily/7",
+  },
+  {
+    date: "2026-02-19",
+    title: "Leccion 8: DTO != Entidad",
+    href: "/daily/8",
+  },
+  {
+    date: "2026-02-23",
+    title: "Leccion 9: Contratos en API",
+    href: "/daily/9",
+  },
+  {
+    date: "2026-02-23",
+    title: "Leccion 10: 400 vs 401 vs 403 vs 500",
+    href: "/daily/10",
+  },
+  {
+    date: "2026-03-03",
+    title: "Leccion 16: Estados y maquinas de estados",
+    href: "/daily/16",
+  },
+  {
+    date: "2026-03-05",
+    title: "Leccion 18: Side Effects",
+    href: "/daily/18",
+  },
+  {
+    date: "2026-04-06",
+    title: "Leccion 39: Soft Delete",
+    href: "/daily/39",
+  },
+  {
+    date: "2026-04-10",
+    title: "Leccion 42: Invariantes",
+    href: "/daily/42",
+  },
+  {
+    date: "2026-04-13",
+    title: "Leccion 43: Entidades Anemicas vs Ricas",
+    href: "/daily/43",
+  },
+  {
+    date: "2026-04-28",
+    title: "Leccion 56: Manejo de errores",
+    href: "/daily/56",
+  },
+  {
     date: "2026-05-06",
     title: "Leccion 61: Validacion de input: la primera linea de defensa",
     href: "/daily/61",
