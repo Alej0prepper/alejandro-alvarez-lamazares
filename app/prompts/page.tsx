@@ -9,6 +9,11 @@ export default function PromptsPage() {
         <Link href="/profile" className={styles.backLink}>Volver al perfil</Link>
       </header>
       <div className={styles.list}>
+        <Link href="/prompts/frontend-implementation" className={styles.promptCard}>
+          <span className={styles.icon} aria-hidden="true">{"UI"}</span>
+          <span><strong>Preparar un prompt de implementación frontend</strong><small>Analiza el producto, el repositorio y el backend para redactar instrucciones de diseño, integración y validación para otro agente.</small></span>
+          <span className={styles.arrow} aria-hidden="true">→</span>
+        </Link>
         <Link href="/prompts/implement-class" className={styles.promptCard}>
           <span className={styles.icon} aria-hidden="true">{"<>"}</span>
           <span><strong>Implementar una clase práctica</strong><small>Analiza la lección y el repositorio, implementa el alcance incremental y verifica el resultado con evidencia.</small></span>
