@@ -4,7 +4,7 @@
 
 Cada entrada indica el número, el título y la ruta de la clase, en orden numérico. Mantén este documento al añadir o renombrar clases siguiendo el [prompt para añadir una clase diaria](docs/prompts/add-daily-class.md). El roadmap contiene la planificación futura y no forma parte de este listado.
 
-Hay 191 clases publicadas. No existen carpetas para los días 1–3, 150, 163, 167, 189, 191–198 ni 204–205; el día 4 conserva una página pendiente de contenido y no se cuenta como publicado.
+Hay 192 clases publicadas. No existen carpetas para los días 1–3, 150, 163, 167, 189, 191–198, 204–205 ni 210; el día 4 conserva una página pendiente de contenido y no se cuenta como publicado.
 
 - [Clase 5: Idempotencia](/daily/5)
 - [Clase 6: Orquestacion](/daily/6)
@@ -197,3 +197,4 @@ Hay 191 clases publicadas. No existen carpetas para los días 1–3, 150, 163, 1
 - [Clase 207: Distinguir restricciones de preferencias](/daily/207)
 - [Clase 208: Dividir una funcionalidad en entregas verticales](/daily/208)
 - [Clase 209: Definir el alcance de una primera versión](/daily/209)
+- [Clase 211: Investigar una incertidumbre con un spike](/daily/211)
