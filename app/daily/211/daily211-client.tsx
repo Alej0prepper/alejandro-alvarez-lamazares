@@ -154,7 +154,7 @@ const sections: LessonSection[] = [
     "paragraphs": [
       "Regla mental: una duda concreta, una comprobación acotada y una conclusión que permita avanzar.",
       "Ya puedes investigar una incertidumbre antes de comprometerte con una solución. Deja explícito qué aprendiste y hasta dónde permite decidir la evidencia.",
-      "En el día 212, todavía planificado, veremos cómo estimar haciendo visibles los supuestos y las incertidumbres."
+      "En el día 212 veremos cómo estimar haciendo visibles los supuestos y las incertidumbres."
     ]
   }
 ];
@@ -209,7 +209,7 @@ export default function Daily211Client() {
           </div>
         </details>}
       </div></section>)}
-      <div className={styles.relatedLinks}><Link className={styles.pill} href="/daily/206">Día 206: rendimiento medible</Link><Link className={styles.pill} href="/daily/199">Día 199: reproducción mínima</Link></div>
+      <div className={styles.relatedLinks}><Link className={styles.pill} href="/daily/212">Día 212: estimar con supuestos visibles</Link><Link className={styles.pill} href="/daily/206">Día 206: rendimiento medible</Link><Link className={styles.pill} href="/daily/199">Día 199: reproducción mínima</Link></div>
       <div className={styles.footerNav}><Link className={styles.btn} href="/daily/209"><span className={styles.kbd}>←</span> Día 209 (anterior disponible)</Link><Link className={styles.btn} href="/daily">Ver archivo</Link><Link className={styles.btn} href="/calendar">Ver calendario</Link></div>
     </div></article></div></main>
   </div>;
