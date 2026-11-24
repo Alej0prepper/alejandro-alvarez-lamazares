@@ -157,7 +157,7 @@ const sections: LessonSection[] = [
     "paragraphs": [
       "Regla mental: toda estimación necesita un alcance y unas condiciones que expliquen su rango.",
       "Ya puedes comunicar una previsión que otras personas puedan entender y revisar. Comprueba los supuestos y actualiza la estimación cuando cambie la evidencia.",
-      "En el día 213, todavía planificado, acordaremos qué significa “terminado” y qué evidencia permite cerrar una entrega."
+      "En el día 213 acordaremos qué significa «terminado» y qué evidencia permite cerrar una entrega."
     ]
   }
 ];
@@ -213,7 +213,7 @@ export default function Daily212Client() {
           </div>
         </details>}
       </div></section>)}
-      <div className={styles.relatedLinks}><Link className={styles.pill} href="/daily/211">Día 211: investigar con un spike</Link><Link className={styles.pill} href="/daily/209">Día 209: alcance de una primera versión</Link></div>
+      <div className={styles.relatedLinks}><Link className={styles.pill} href="/daily/213">Día 213: acordar qué significa «terminado»</Link><Link className={styles.pill} href="/daily/211">Día 211: investigar con un spike</Link><Link className={styles.pill} href="/daily/209">Día 209: alcance de una primera versión</Link></div>
       <div className={styles.footerNav}><Link className={styles.btn} href="/daily/211"><span className={styles.kbd}>←</span> Día 211</Link><Link className={styles.btn} href="/daily">Ver archivo</Link><Link className={styles.btn} href="/calendar">Ver calendario</Link></div>
     </div></article></div></main>
   </div>;
