@@ -172,7 +172,7 @@ Content-Type: application/json
     content: (
       <>
         <blockquote className={styles.quote}><strong>Elige un dato y sigue sus asignaciones hasta el resultado.</strong></blockquote>
-        <p className={styles.sub}>Comprueba qué ocurre en cada frontera. En el día 215 veremos cómo elegir nombres que eviten errores de interpretación.</p>
+        <p className={styles.sub}>Comprueba qué ocurre en cada frontera. Continúa en el día 215 para elegir nombres que eviten errores de interpretación.</p>
       </>
     ),
   },
@@ -268,6 +268,7 @@ export default function Daily214Client() {
                 </section>
               ))}
               <div className={styles.relatedLinks}>
+                <Link className={styles.pill} href="/daily/215">Día 215: nombres que evitan errores</Link>
                 <Link className={styles.pill} href={previousLesson}>Día 213: acordar qué significa «terminado»</Link>
               </div>
               <div className={styles.footerNav}>
