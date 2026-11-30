@@ -183,7 +183,7 @@ const sections: LessonSection[] = [
     content: (
       <>
         <blockquote className={styles.quote}><strong>Una entrega termina cuando la evidencia demuestra que cumple el acuerdo de cierre.</strong></blockquote>
-        <p className={styles.sub}>Con esta clase cerramos el bloque sobre necesidades, alcance y planificación. En el día 214 comenzaremos a trabajar sobre el código y leeremos un flujo siguiendo el recorrido de un dato.</p>
+        <p className={styles.sub}>Con esta clase cerramos el bloque sobre necesidades, alcance y planificación. Continúa en el día 214 para leer un flujo siguiendo el recorrido de un dato.</p>
       </>
     ),
   },
@@ -279,6 +279,7 @@ export default function Daily213Client() {
                 </section>
               ))}
               <div className={styles.relatedLinks}>
+                <Link className={styles.pill} href="/daily/214">Día 214: leer código siguiendo un dato</Link>
                 <Link className={styles.pill} href={previousLesson}>Día 212: estimar haciendo visibles los supuestos</Link>
                 <Link className={styles.pill} href="/daily/201">Día 201: demostrar una corrección</Link>
               </div>
