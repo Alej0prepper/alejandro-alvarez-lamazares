@@ -182,7 +182,7 @@ const sections: LessonSection[] = [
     content: (
       <>
         <blockquote className={styles.quote}><strong>Nombra el dato de forma que otra persona pueda utilizarlo sin adivinar su significado.</strong></blockquote>
-        <p className={styles.sub}>En el día 216 aprenderemos a simplificar condiciones mediante cláusulas de guarda.</p>
+        <p className={styles.sub}>Continúa en el día 216 para simplificar condiciones mediante cláusulas de guarda.</p>
       </>
     ),
   },
@@ -278,6 +278,7 @@ export default function Daily215Client() {
                 </section>
               ))}
               <div className={styles.relatedLinks}>
+                <Link className={styles.pill} href="/daily/216">Día 216: simplificar condiciones con cláusulas de guarda</Link>
                 <Link className={styles.pill} href={previousLesson}>Día 214: leer código siguiendo un dato</Link>
               </div>
               <div className={styles.footerNav}>
