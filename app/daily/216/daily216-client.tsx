@@ -284,7 +284,7 @@ export default function Daily216Client() {
                 </section>
               ))}
               <div className={styles.relatedLinks}>
-                <Link className={styles.pill} href={previousLesson}>Día 215: nombres que evitan errores</Link>
+                <Link className={styles.pill} href="/daily/217">Día 217: extraer una función pura</Link>
               </div>
               <div className={styles.footerNav}>
                 <Link className={styles.btn} href={previousLesson}><span className={styles.kbd}>←</span> Día 215</Link>
