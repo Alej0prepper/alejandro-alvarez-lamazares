@@ -272,7 +272,7 @@ export default function Daily217Client() {
                 </section>
               ))}
               <div className={styles.relatedLinks}>
-                <Link className={styles.pill} href={previousLesson}>Día 216: simplificar condiciones con cláusulas de guarda</Link>
+                <Link className={styles.pill} href="/daily/218">Día 218: mutabilidad y referencias compartidas</Link>
               </div>
               <div className={styles.footerNav}>
                 <Link className={styles.btn} href={previousLesson}><span className={styles.kbd}>←</span> Día 216</Link>
