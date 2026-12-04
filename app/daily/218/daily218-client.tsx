@@ -273,7 +273,7 @@ export default function Daily218Client() {
                 </section>
               ))}
               <div className={styles.relatedLinks}>
-                <Link className={styles.pill} href={previousLesson}>Día 217: extraer una función pura</Link>
+                <Link className={styles.pill} href="/daily/220">Día 220: complejidad algorítmica con un problema cotidiano</Link>
               </div>
               <div className={styles.footerNav}>
                 <Link className={styles.btn} href={previousLesson}><span className={styles.kbd}>←</span> Día 217</Link>
