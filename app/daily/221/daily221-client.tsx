@@ -306,6 +306,7 @@ export default function Daily221Client() {
               ))}
               <div className={styles.relatedLinks}>
                 <Link className={styles.pill} href={previousLesson}>Día 220: complejidad algorítmica con un problema cotidiano</Link>
+                <Link className={styles.pill} href="/daily/222">Día 222: composición frente a herencia</Link>
               </div>
               <div className={styles.footerNav}>
                 <Link className={styles.btn} href={previousLesson}><span className={styles.kbd}>←</span> Día 220</Link>
