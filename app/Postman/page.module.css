@@ -1,0 +1,268 @@
+.page {
+  --border: #2c405b;
+  --accent: #60d8ff;
+  background: #081322;
+  color: #e7efff;
+  min-height: 100dvh;
+  padding: 24px max(4vw, 16px);
+  font-size: 14px;
+  color-scheme: dark;
+}
+.page header,
+.actions,
+.line,
+.bar,
+.entry,
+.page nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.page header,
+.grid {
+  max-width: 1440px;
+  margin: auto;
+}
+.page header {
+  padding-bottom: 22px;
+  gap: 20px;
+}
+.page header span {
+  margin-left: auto;
+  color: #9cb0c9;
+}
+.page h1 {
+  font-size: 24px;
+  font-weight: 750;
+}
+.page h2 {
+  font-size: 16px;
+  font-weight: 700;
+}
+.page a,
+.entry strong,
+.page code {
+  color: var(--accent);
+}
+.grid {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 22px;
+}
+.workspace {
+  min-width: 0;
+}
+.page section,
+.page aside,
+.page dialog {
+  background: #101f33;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.page section,
+.workspace > p {
+  margin-top: 16px;
+}
+.page dialog {
+  margin: auto;
+  color: inherit;
+  width: min(94vw, 600px);
+}
+.page dialog::backdrop {
+  background: #0009;
+}
+.page aside {
+  align-self: start;
+  min-width: 0;
+}
+.page aside h2 + *,
+.page aside > button {
+  margin-top: 12px;
+}
+.page aside h2:not(:first-child) {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  margin-top: 24px;
+}
+.page p {
+  color: #afc2db;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+.page .message {
+  color: #ffdc9c;
+  overflow-wrap: anywhere;
+}
+.actions,
+.line {
+  flex-wrap: wrap;
+}
+.line {
+  margin: 10px 0;
+}
+.page input:not([type="checkbox"]),
+.page select,
+.page textarea,
+.page button,
+.file {
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 9px 12px;
+  background: #091628;
+  min-width: 0;
+  max-width: 100%;
+}
+.page input:not([type="checkbox"]),
+.page textarea,
+.page pre,
+.bar select {
+  font: 14px/1.55 var(--font-app-mono);
+}
+.page input:not([type="checkbox"]),
+.file {
+  flex: 1;
+}
+.page input[type="checkbox"] {
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+}
+.page label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: #c3d4e9;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.file {
+  position: relative;
+  overflow: hidden;
+}
+.file input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.page textarea {
+  width: 100%;
+  margin: 12px 0;
+  min-height: 155px;
+}
+.page button,
+.page select {
+  cursor: pointer;
+  background: #172b45;
+  font-weight: 600;
+}
+.page button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.page button:hover:not(:disabled),
+.page select:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.page :focus-visible,
+.file:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.entry {
+  gap: 4px;
+  margin: 5px 0;
+}
+.entry button:first-child {
+  flex: 1;
+  text-align: left;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  font-weight: 400;
+}
+.bar select,
+.ok {
+  color: #6ce9b0;
+}
+.fail {
+  color: #ff9187;
+}
+.page .send,
+.page .send:hover:not(:disabled) {
+  background: var(--accent);
+  color: #061426;
+  padding-inline: 24px;
+}
+.page nav {
+  border-bottom: 1px solid var(--border);
+  margin: 16px 0;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.page nav button {
+  background: none;
+  color: #adc0d9;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+}
+.page nav button[aria-pressed="true"] {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.page pre {
+  background: #081526;
+  padding: 16px;
+  border-radius: 8px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 60vh;
+}
+@media (max-width: 850px) {
+  .grid {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .page aside {
+    width: 100%;
+  }
+  .page header span {
+    display: none;
+  }
+}
+@media (max-width: 580px) {
+  .page section,
+  .page aside {
+    padding: 12px;
+  }
+  .bar {
+    flex-wrap: wrap;
+  }
+  .bar input:not([type="checkbox"]) {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .bar button {
+    margin-left: auto;
+  }
+  .page nav button,
+  .page button,
+  .page input:not([type="checkbox"]),
+  .page select {
+    padding: 8px;
+  }
+  .line:has(.file),
+  .line:has(> select) {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+  }
+  .line .file,
+  .line:has(> select) > input:last-of-type:not([type="checkbox"]) {
+    grid-column: 1/3;
+  }
+}
