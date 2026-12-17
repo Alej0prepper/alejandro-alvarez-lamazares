@@ -114,6 +114,7 @@ export default function RestLitePage() {
             <a href="#checklist-final" className={styles.button}>
               Ver checklist final
             </a>
+            <Link href="/Postman" className={styles.button}>Probar una API</Link>
             <Link href="/rest" className={styles.button}>
               REST Atlas
             </Link>
